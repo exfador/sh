@@ -6,9 +6,9 @@
 
 ## Какой установщик выбрать
 
-**FunPay Cardinal с GNU Screen**　Откройте [скрипт установки](installer_sh.sh). Скрипт основан на предыдущей версии установщика от [sidor0912](https://github.com/sidor0912).
+**FunPay Cardinal с GNU Screen**　Откройте [<kbd>скрипт установки</kbd>](installer_sh.sh). Скрипт основан на предыдущей версии установщика от [<kbd>sidor0912</kbd>](https://github.com/sidor0912).
 
-**CXH FP с systemd на Ubuntu**　Для этой версии есть [отдельный установщик](https://github.com/exfador/install-cxh-fp).
+**CXH FP с systemd на Ubuntu**　Для этой версии есть [<kbd>отдельный установщик</kbd>](https://github.com/exfador/install-cxh-fp).
 
 > [!WARNING]
 > Установка меняет системное окружение. Перед запуском изучите команды скрипта и проверьте совместимость выбранной версии с сервером.
