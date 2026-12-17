@@ -1,5 +1,3 @@
-![FunPay Cardinal · Linux](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-sh.png)
-
 # Установка FunPay Cardinal на Linux
 
 Скрипт на Bash предлагает выбрать версию FunPay Cardinal и системного пользователя. Консоль бота доступна через GNU Screen.
